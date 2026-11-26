@@ -534,8 +534,69 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .vase-image {
-    max-width: 100%;
+    max-width: 90%;
     height: auto;
+}
+
+/* Homepage classes */
+.classes-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 4rem;
+    margin-top: 3rem;
+    padding: 3rem 0 1rem;
+    border-top: 1px solid #831714;
+}
+
+.classes-image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.classes-content h2 {
+    font-size: 2rem;
+    font-weight: 500;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+
+.classes-content p {
+    margin-bottom: 1.5rem;
+}
+
+a.classes-link {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    border: 1px solid #831714;
+    color: #F4F1EA;
+    background-color: #831714;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a.classes-link:hover {
+    background-color: #5c100e;
+    color: #F4F1EA;
+}
+
+.classes-link:focus-visible {
+    outline: 2px solid #831714;
+    outline-offset: 4px;
+}
+
+@media (max-width: 768px) {
+    .classes-section {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        margin-top: 2rem;
+        padding-top: 2rem;
+    }
+
+    .classes-content h2 {
+        font-size: 1.75rem;
+    }
 }
 
 /* Footer Styles */
@@ -678,7 +739,7 @@ h1, h2, h3, h4, h5, h6 {
     }
     
     .vase-image {
-        max-height: 300px;
+        max-height: 270px;
     }
 }
 
