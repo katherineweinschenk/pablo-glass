@@ -26,9 +26,3 @@ Absolutely! Come in --- we'll be happy to explain what's happening and answer an
 
 In most cases, we are not able to repair glass, especially if not created by one of our artists.
 
-**Q: Do you offer glass making classes?** 
-
-We do not currently offer regular classes. It's hard to find teachers — if you want to teach, reach out!
-
-
-
